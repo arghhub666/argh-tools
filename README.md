@@ -40,6 +40,22 @@ Ambil APK terbaru dari halaman **[Releases](https://github.com/arghhub666/argh-t
 4. Periksa layar instal: nama **ARGH Tools**, izin hanya internet dan cek jaringan.
 5. Setelah terpasang, izin instal tadi boleh dimatikan lagi.
 
+## Cara Instal dengan Aman
+
+![Panduan instal aman ARGH Tools](docs/panduan-instal.png)
+
+Saat memasang APK di luar Google Play Store, Android menampilkan peringatan **"Tidak dapat memverifikasi developer aplikasi"**. Itu normal: peringatan ini soal status pendaftaran developer di program verifikasi Google, bukan hasil pemindaian virus. ARGH Tools belum terdaftar di program itu, jadi peringatan akan tetap muncul — ikuti langkah aman ini:
+
+1. **Unduh hanya dari sumber resmi** — halaman rilis repo ini atau halaman resmi ARGH Tools di APKPure. Jangan dari situs lain atau tautan grup chat.
+2. **Ketuk berkas APK** (`ARGHTools-v1.0.0.apk`). Izinkan "Instal aplikasi tidak dikenal" hanya untuk aplikasi pembuka berkas/browser kamu.
+3. **Peringatan developer belum terverifikasi? Ketuk "Tetap instal".**
+4. **Periksa nama dan izinnya**: nama aplikasi **ARGH Tools**, izin hanya **internet**. Bila berbeda, batalkan — itu bukan berkas resmi.
+5. **Selesai** — matikan lagi izin "Instal aplikasi tidak dikenal" tadi.
+
+Verifikasi berkas (SHA-256): `9a0de5eed9e0b5bdf24f46510cb32552c052f0643f1c550d26c8f71d88b258b7` — cocokkan dengan `Get-FileHash` di Windows atau `shasum -a 256` di macOS/Linux. Bila berbeda, jangan pasang; unduh ulang dari tautan resmi.
+
+Izin aplikasi hanya `INTERNET` dan `ACCESS_NETWORK_STATE`. Tanpa akses berkas luas, kontak, lokasi, SMS, kamera, atau mikrofon. Pemrosesan lokal di perangkat, tanpa akun, tanpa iklan, tanpa tracker. Kebijakan privasi: https://github.com/arghhub666/argh-tools/blob/main/PRIVACY.md
+
 ## Keamanan
 
 - Izin hanya **internet** dan **cek jaringan**. Tanpa akses berkas luas, kontak, lokasi, SMS, kamera, atau mikrofon.
